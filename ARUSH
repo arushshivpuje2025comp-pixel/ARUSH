@@ -1,0 +1,19 @@
+#include <stdio.h>
+int main()
+{
+    int water_level;
+    printf("Enter water level: ");
+    scanf("%d", &water_level);
+    
+    if (water_level < 50)
+    {
+        printf("\nSprinkler has turned ON\n");
+    }
+    
+    else (water_level >= 50);
+    {
+        printf("\nSprinkler has turned OFF.\n");
+    }
+    
+    return 0;
+}
